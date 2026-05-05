@@ -3,8 +3,32 @@
   "WorkspaceRootPath": "D:\\New folder\\MODUL10_103022400014\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{57484DB1-344A-4D51-95DC-CB06092F948F}|MODUL10_103022400014\\MODUL10_103022400014.csproj|d:\\new folder\\modul10_103022400014\\modul10_103022400014\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{57484DB1-344A-4D51-95DC-CB06092F948F}|MODUL10_103022400014\\MODUL10_103022400014.csproj|solutionrelative:modul10_103022400014\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|d:\\new folder\\modul10_103022400014\\modul10_103022400014\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|solutionrelative:modul10_103022400014\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|d:\\new folder\\modul10_103022400014\\modul10_103022400014\\controllers\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|solutionrelative:modul10_103022400014\\controllers\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|d:\\new folder\\modul10_103022400014\\modul10_103022400014\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|solutionrelative:modul10_103022400014\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|d:\\new folder\\modul10_103022400014\\modul10_103022400014\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|solutionrelative:modul10_103022400014\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|d:\\new folder\\modul10_103022400014\\modul10_103022400014\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|solutionrelative:modul10_103022400014\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|d:\\new folder\\modul10_103022400014\\modul10_103022400014\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|solutionrelative:modul10_103022400014\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|d:\\new folder\\modul10_103022400014\\modul10_103022400014\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DDB0BD4-895E-D648-3A0F-076C69EF5737}|MODUL10_103022400014\\MODUL10_103022400014.csproj|solutionrelative:modul10_103022400014\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +38,22 @@
       "DocumentGroups": [
         {
           "DockedHeight": 218,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Game.cs",
+              "DocumentMoniker": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Game.cs",
+              "RelativeDocumentMoniker": "MODUL10_103022400014\\Game.cs",
+              "ToolTip": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Game.cs",
+              "RelativeToolTip": "MODUL10_103022400014\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T23:58:14.305Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
@@ -29,14 +67,83 @@
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Controllers\\GameController.cs",
+              "RelativeDocumentMoniker": "MODUL10_103022400014\\Controllers\\GameController.cs",
+              "ToolTip": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Controllers\\GameController.cs",
+              "RelativeToolTip": "MODUL10_103022400014\\Controllers\\GameController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T01:07:31.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MODUL10_103022400014\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MODUL10_103022400014\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T01:06:31.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "MODUL10_103022400014\\WeatherForecast.cs",
+              "ToolTip": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\WeatherForecast.cs",
+              "RelativeToolTip": "MODUL10_103022400014\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T01:05:12.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "MODUL10_103022400014\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "MODUL10_103022400014\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T01:02:42.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class.cs",
+              "DocumentMoniker": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Controllers\\Class.cs",
+              "RelativeDocumentMoniker": "MODUL10_103022400014\\Controllers\\Class.cs",
+              "ToolTip": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Controllers\\Class.cs",
+              "RelativeToolTip": "MODUL10_103022400014\\Controllers\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T00:04:09.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Program.cs",
               "RelativeDocumentMoniker": "MODUL10_103022400014\\Program.cs",
               "ToolTip": "D:\\New folder\\MODUL10_103022400014\\MODUL10_103022400014\\Program.cs",
               "RelativeToolTip": "MODUL10_103022400014\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-04T23:47:40.974Z",
               "EditorCaption": ""
